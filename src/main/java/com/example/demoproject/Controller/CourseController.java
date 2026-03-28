@@ -9,7 +9,7 @@ import java.util.Arrays;
 import java.util.List;
 
 @RestController
-public class CourseContorller {
+public class CourseController {
 
     @RequestMapping("/course")
     public List<Course> retrieveAllCourses(){
