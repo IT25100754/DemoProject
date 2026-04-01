@@ -33,4 +33,10 @@ public class Grade {
                 ", marks=" + marks +
                 '}';
     }
+
+    public String getGrade() {
+        if (marks >= 75) return "A";
+        else if (marks >= 50) return "B";
+        return "C";
+    }
 }

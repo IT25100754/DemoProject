@@ -2,7 +2,9 @@ package com.example.demoproject.Controller;
 
 
 import com.example.demoproject.Model.Course;
+
 import org.springframework.web.bind.annotation.RequestMapping;
+
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.Arrays;
@@ -19,4 +21,5 @@ public class CourseController {
         );
 
     }
+
 }

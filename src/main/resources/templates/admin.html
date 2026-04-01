@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLIIT | Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" th:href="@{/css/admin.css}">
+</head>
+<body>
+
+
+<nav class="sidebar">
+    <div class="brand">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>SLIIT Admin</span>
+    </div>
+    <ul class="menu">
+        <li class="active" data-target="dashboard"><i class="fa-solid fa-house"></i> Student Details</li>
+        <li data-target="students"><i class="fa-solid fa-user-graduate"></i> Students</li>
+        <li data-target="courses"><i class="fa-solid fa-book-open"></i> Courses</li>
+        <li data-target="requests"><i class="fa-solid fa-clipboard-check"></i> Requests <span class="badge-count">5</span></li>
+        <li data-target="settings"><i class="fa-solid fa-sliders"></i> Settings</li>
+    </ul>
+    <div class="logout">
+        <i class="fa-solid fa-right-from-bracket"></i> Logout
+    </div>
+</nav>
+
+
+<main class="content">
+    <header class="top-nav">
+        <div class="search-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search ID or Name...">
+        </div>
+        <div class="admin-profile">
+            <button class="btn-add">+ Add Course</button>
+            <div class="avatar">AD</div>
+        </div>
+    </header>
+
+
+    <section class="stats-grid">
+        <div class="card stat">
+            <p>Total Students</p>
+            <h3>1,240</h3>
+            <span class="trend">+20 this week</span>
+        </div>
+        <div class="card stat">
+            <p>Active Courses</p>
+            <h3>48</h3>
+            <span class="trend">Semester 2</span>
+        </div>
+        <div class="card stat">
+            <p>Pending Requests</p>
+            <h3 >12</h3>
+            <span class="trend">Needs Action</span>
+        </div>
+        <div class="card stat">
+            <p>System Load</p>
+            <h3>85%</h3>
+            <span class="trend">Peak Hours</span>
+        </div>
+    </section>
+
+
+    <section class="data-view">
+        <div class="card table-container">
+            <div class="table-header">
+                <h2>Pending Registrations</h2>
+                <a href="#">View All</a>
+            </div>
+            <table>
+                <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Course Code</th>
+                    <th>Date Applied</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+                <tbody id="request-table">
+                <tr>
+                    <td>John Doe</td>
+                    <td>CS-101</td>
+                    <td>Oct 26, 2025</td>
+                    <td><span class="status pending">Pending</span></td>
+                    <td>
+                        <button class="action approve" title="Approve"><i class="fa-solid fa-check"></i></button>
+                        <button class="action reject" title="Reject"><i class="fa-solid fa-xmark"></i></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Sarah Smith</td>
+                    <td>MTH-202</td>
+                    <td>Oct 25, 2025</td>
+                    <td><span class="status pending">Pending</span></td>
+                    <td>
+                        <button class="action approve" title="Approve"><i class="fa-solid fa-check"></i></button>
+                        <button class="action reject" title="Reject"><i class="fa-solid fa-xmark"></i></button>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
